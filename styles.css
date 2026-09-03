@@ -790,37 +790,41 @@ h3 {
     min-height: 0;
     display: grid;
     place-items: center;
-    overflow: hidden;
+    overflow: visible;
+    padding: 12px 0 8px;
   }
 
   .phone-scene {
-    width: min(100%, 520px);
-    min-height: 520px;
-    padding: 36px 28px 28px;
+    width: min(100%, 560px);
+    min-height: 0;
+    padding: 64px 48px 56px;
+    overflow: visible;
     transform: none;
     transform-style: preserve-3d;
   }
 
   .phone {
-    width: min(280px, 58vw);
+    width: min(260px, 52vw);
     transform: rotateX(8deg) rotateY(-16deg) rotateZ(4deg) translateZ(40px);
   }
 
   .bot-head {
-    top: -18px;
-    right: 8px;
-    width: min(190px, 34vw);
-    transform: translateZ(180px) rotateY(-18deg) rotateZ(8deg);
+    top: 8px;
+    right: 12%;
+    width: min(160px, 28vw);
+    transform: translateZ(140px) rotateY(-18deg) rotateZ(8deg);
   }
 
   .card-leads {
-    left: 12px;
-    transform: translateZ(130px) rotateY(-12deg);
+    top: 84px;
+    left: 8%;
+    transform: translateZ(110px) rotateY(-12deg);
   }
 
   .card-revenue {
-    right: 8px;
-    transform: translateZ(150px) rotateY(14deg);
+    right: 6%;
+    bottom: 72px;
+    transform: translateZ(130px) rotateY(14deg);
   }
 
   .stats-panel,
@@ -881,48 +885,50 @@ h3 {
 
   .hero-visual {
     min-height: 0;
-    overflow: hidden;
+    overflow: visible;
+    padding: 8px 0 4px;
   }
 
   .phone-scene {
     width: 100%;
-    min-height: 430px;
-    padding: 48px 12px 28px;
+    min-height: 0;
+    padding: 76px 42px 88px;
+    overflow: visible;
     transform: none;
     transform-style: preserve-3d;
   }
 
   .phone {
-    width: min(220px, 58vw);
-    transform: rotateX(8deg) rotateY(-16deg) rotateZ(4deg) translateZ(40px);
+    width: min(200px, 50vw);
+    transform: rotateX(8deg) rotateY(-16deg) rotateZ(4deg) translateZ(28px);
   }
 
   .bot-head {
-    top: 8px;
-    right: 4px;
-    width: min(120px, 32vw);
-    transform: translateZ(180px) rotateY(-18deg) rotateZ(8deg);
+    top: 24px;
+    right: 14%;
+    width: min(108px, 26vw);
+    transform: translateZ(120px) rotateY(-18deg) rotateZ(8deg);
   }
 
   .phone-card {
-    min-width: 104px;
-    padding: 12px 14px;
+    min-width: 96px;
+    padding: 10px 12px;
   }
 
   .phone-card strong {
-    font-size: 1.45rem;
+    font-size: 1.3rem;
   }
 
   .card-leads {
-    top: 72px;
-    left: 4px;
-    transform: translateZ(130px) rotateY(-12deg);
+    top: 86px;
+    left: 6%;
+    transform: translateZ(100px) rotateY(-12deg);
   }
 
   .card-revenue {
-    right: 0;
-    bottom: 88px;
-    transform: translateZ(150px) rotateY(14deg);
+    right: 4%;
+    bottom: 64px;
+    transform: translateZ(110px) rotateY(14deg);
   }
 
   .stats-panel,
@@ -959,23 +965,24 @@ h3 {
   }
 
   .phone-scene {
-    min-height: 390px;
-    padding: 40px 8px 20px;
+    padding: 72px 36px 84px;
   }
 
   .phone {
-    width: min(196px, 56vw);
-    transform: rotateX(8deg) rotateY(-16deg) rotateZ(4deg) translateZ(40px);
+    width: min(176px, 48vw);
+    transform: rotateX(8deg) rotateY(-16deg) rotateZ(4deg) translateZ(24px);
   }
 
   .bot-head {
-    width: min(102px, 30vw);
-    transform: translateZ(160px) rotateY(-18deg) rotateZ(8deg);
+    top: 28px;
+    right: 16%;
+    width: min(92px, 24vw);
+    transform: translateZ(110px) rotateY(-18deg) rotateZ(8deg);
   }
 
   .card-leads,
   .card-revenue {
-    min-width: 96px;
-    padding: 10px 12px;
+    min-width: 88px;
+    padding: 8px 10px;
   }
 }
